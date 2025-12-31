@@ -1,0 +1,5 @@
+Software testing is a crucial process in the software development lifecycle (SDLC)
+ that involves evaluating and verifying a software application to ensure it works as 
+expected, meets specified requirements, and is free of defects. The primary goals are
+ to find bugs early, improve product quality and reliability, and ensure customer 
+satisfaction, ultimately saving time and money. 
